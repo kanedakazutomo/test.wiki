@@ -19,7 +19,7 @@
 　ローカルリポジトリにgit add、git commitコマンドによりコミット<br>
 ・git statusでファイルの追加を確認
 ## index.phpをmasterに登録
-・ローカルリポジトリでgit remote add origin git@github.com:kanedakazutomo/test.gitにより
+・ローカルリポジトリでgit remote add origin git@github.com:kanedakazutomo/test.gitにより<br>
 　リモートリポジトリにGitHubのリポジトリを指定(origin 後部分が上記で確認したSSH接続方式のURL) <br>
 ・ローカルリポジトリの変更をsudo git push -u origin masterでリモートリポジトリへ反映させるためにプッシュ
 　＞リモートリポジトリへpushできないという問題が発生したが、エラーメッセージでのWeb検索により原因を把握<br>
