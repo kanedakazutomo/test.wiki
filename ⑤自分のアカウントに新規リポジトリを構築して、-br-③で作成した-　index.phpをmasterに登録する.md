@@ -11,7 +11,8 @@
 ・参考サイト<http://monsat.hatenablog.com/entry/generating-ssh-keys-for-github> <br>
 　を参考にSSH認証の公開鍵と秘密鍵を作成<br>
 ・/home/ubuntutest/.ssh/内でid_rsa.pubの中身を全てコピー<br>
-・GitHubで「SSH Keys」→「Add key」を選択し、上記コピー内容をKey項目に貼り付け、公開鍵を登録<br>
+・GitHubで「SSH Keys」→「Add key」を選択し、上記コピー内容をKey項目に貼り付け、<br>
+　公開鍵を登録<br>
 ・ssh -T git@github.comで接続を確認
 ## index.phpをローカルリポジトリにコミット
 ・ローカルリポジトリ内でcp /etc/apache2/index.php index.phpによりファイルをコピー<br>
