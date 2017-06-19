@@ -7,9 +7,9 @@
 ・wgetコマンドで、WebサイトからphpMyAdmin-4.7.1-all-languages.tar.gzをダウンロード<br>
 　＞ダウンロード後ファイルをsudo tar zxvf コマンドで解凍しようとしたができなかったため断念(後に原因発覚)<br>
 　※エラーメッセージ<br>
-　　gzip: stdin: not in gzip format
-　　tar: Child returned status 1
-　　tar: Error is not recoverable: exiting now
+　　gzip: stdin: not in gzip format<br>
+　　tar: Child returned status 1<br>
+　　tar: Error is not recoverable: exiting now<br>
 　　そもそもダウンロードに失敗していたため、解凍できず
 　　原因：wgetコマンド指定時のURLに誤りがあったため
 ・apt-get update→apt-get installコマンドでphpadminをダウンロード
