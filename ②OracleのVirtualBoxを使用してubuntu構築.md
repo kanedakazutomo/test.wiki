@@ -6,7 +6,8 @@
 　　佐藤さんにアドバイスをもらい解決<br>
 ・参考サイト<https://eng-entrance.com/virtualbox-install>を参考に操作を進め、インストール
 ## Ubuntuのダウンロード
-・Ubuntuの公式サイトからisoファイル 64bit版<https://www.ubuntu.com/download/desktop> をダウンロード
+・Ubuntuの公式サイトからisoファイル 64bit版<https://www.ubuntu.com/download/desktop><br>
+　をダウンロード
 ## VMの作成
 ・参考サイト<http://sicklylife.hatenablog.com/entry/2016/11/28/210512> を参考に操作を進め、<br>
 　VirtualBox上で各設定を行った<br>
@@ -17,7 +18,8 @@
   ＞プロミスキャスモードの設定を行っておらず接続がうまくいかなかったが、slackを通じアドバイスを受け解決<br>
 ・VirtualBox上の環境設定にて、ホストオンリーネットワークの設定を行った<br> 
 　参考サイト<http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915> を参考に操作を進めた<br>
-　＞ホストオンリーネットワークの作成が行われておらず接続がうまくいかなかったが、上記と同様にslackを通じアドバイスを受け解決
+　＞ホストオンリーネットワークの作成が行われておらず接続がうまくいかなかったが、<br>
+　　上記と同様にslackを通じアドバイスを受け解決
 ## VM上UbuntuにWindows側のTeratermでログイン
 ・VM上Ubuntuを起動<br>
 ・Ctrl + Alt + T でターミナルを起動<br>
