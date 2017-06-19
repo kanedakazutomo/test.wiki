@@ -6,8 +6,8 @@
 ・キーワード検索「github 二段階認証」を行い、参考サイト<http://qiita.com/katsukii/items/9773e9cfea7d929fcf9c> を<br>
 　参考にGithub設定画面で「Set up using an app」を選択し、6桁のパスワードを入力<br>
 　※ワンタイムパスワードは時間で変化するため最新のものを使用すよう気をつける必要あり<br>
-・Githubアカウント画面で右上アイコンから「Settings」を選択、「Security」でTwo-factor authenticationの<br>
-　statusがonであることを確認
+・Githubアカウント画面で右上アイコンから「Settings」を選択、「Security」で<br>
+　Two-factor authenticationのstatusがonであることを確認
 ## slackへのアクセス
 ・キーワード検索「slack」を行い、アカウントを作成<br>
 ・メールアドレスを佐藤さんに送付し、招待を受けログイン
