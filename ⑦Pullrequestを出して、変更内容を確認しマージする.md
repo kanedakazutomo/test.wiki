@@ -3,4 +3,4 @@
 ・コメント欄に変更点などをコメントし、「Create pull request」ボタンを押下
 ## マージする
 ・該当のpullrequestに対してのコメント内容を確認<br>
-・よければコメントを返し、「Merge pull request」ボタンを押下しマージ
+・コメントを返し、「Merge pull request」ボタンを押下しマージ
