@@ -8,7 +8,7 @@
 　　時間を費やしてしまい、アドバイスを受けWinscpをインストールし、ubuntu内の<br>
 　　構造の把握を行い、理解度を深めた<br>
 　　キーワード検索を行い、参考サイト<br>
-<http://qiita.com/hal1437/items/a601236d9d3b8f98d097>にあるように、<br>
+　　<http://qiita.com/hal1437/items/a601236d9d3b8f98d097>にあるように、<br>
 　　インストールの順番により、ほとんど自動で設定が行われることがわかり解決
 ## php+apache動作確認
 ・参考サイト<http://qiita.com/hal1437/items/a601236d9d3b8f98d097> を参考に、<br>
