@@ -12,7 +12,7 @@
 ・VMの設定で二つのネットワークアダプターを有効化(NAT、ホストオンリー)<br>
   ＞プロミスキャスモードの設定を行っておらず接続がうまくいかなかったが、slackを通じアドバイスを受け解決<br>
 ・VirtualBox上の環境設定にて、ホストオンリーネットワークの設定を行った<br> 
-　参考サイト(http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915) を参考に操作を進めた
+　参考サイト(http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915) を参考に操作を進めた<br>
 　＞ホストオンリーネットワークの作成が行われておらず接続がうまくいかなかったが、上記と同様にslackを通じアドバイスを受け解決
 ## VM上UbuntuにWindows側のTeratermでログイン
 ・VM上Ubuntuを起動<br>
