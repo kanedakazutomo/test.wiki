@@ -1,7 +1,8 @@
 ## 新規リポジトリの構築
 ・参考サイト(https://techacademy.jp/magazine/6235) を参考にGitHubに新規リポジトリを構築<br>
 　※「Initialize this repository with a README」にチェックを入れず、作成<br>
-　　 作成後URL項目をSSH接続方式にし、URLを確認しておく<br>
+　　作成後URL項目をSSH接続方式にし、URLを確認しておく<br>
+　　(GitHubで二重認証設定しているとhttpsではリポジトリごとのアクセストークンを生成する必要がある)<br>
 ・VMのUbuntuにapt-get install gitでgitをインストール<br>
 ・上記サイトを参考にUbuntu内に新規ディレクトリを作成、Gitリポジトリに変換しローカルリポジトリとする<br>
 ## GitHubにSSH接続
@@ -15,5 +16,7 @@
 ・git statusでファイルの追加を確認
 ## index.phpをmasterに登録
 ・ローカルリポジトリでgit remote add origin git@github.com:kanedakazutomo/test.gitによりリモートリポジトリに<br>
-　GitHubのリポジトリを指定(origin 後のURLは上記で確認したSSH接続方式のURL) <br>
+　GitHubのリポジトリを指定(origin 後部分が上記で確認したSSH接続方式のURL) <br>
 ・ローカルリポジトリの変更をsudo git push -u origin masterでリモートリポジトリへ反映させるためにプッシュ
+　＞リモートリポジトリへpushできないという問題が発生したが、エラーメッセージでのWeb検索により原因を把握<br>
+　　その後、改善策をキーワード検索「github ssh 設定」により発見し解決
