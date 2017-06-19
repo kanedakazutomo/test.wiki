@@ -1,6 +1,7 @@
 ## VirtualBoxのダウンロード
 ・ダウンロードページ<br>
-<http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp><br>　より、「Oracle VM VirtualBox Base Packages」の「 Windows Installer」を選択しVirtualBox5.1.22.をダウンロード<br>
+<http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp><br>　より、「Oracle VM VirtualBox Base Packages」の「 Windows Installer」を選択し<br>
+　VirtualBox5.1.22.をダウンロード<br>
 　＞ダウンロードの際、どのタイプを選択すべきか判断がつかず、<br>
 　　佐藤さんにアドバイスをもらい解決<br>
 ・参考サイト<https://eng-entrance.com/virtualbox-install>を参考に操作を進め、インストール
