@@ -12,6 +12,8 @@
 　　そもそもダウンロードに失敗していたため、解凍できず<br>
 　　原因：wgetコマンド指定時のURLに誤りがあったため<br>
 ・apt-get update→apt-get installコマンドでphpadminをダウンロード<br>
-・ダウンロード後phpadminディレクトリをmv -v work/ phpadmin/ wwwで移動
-## phpadminの設定
-・参考サイト(http://zaka-think.com/linux/ubuntu/ubuntu%E3%81%A7phpmyadmin%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/) 
+・ダウンロード後phpadminディレクトリをmv -v work/ phpadmin/ wwwで移動させた
+## apache+phpadminの設定
+・参考サイト(http://zaka-think.com/linux/ubuntu/ubuntu%E3%81%A7phpmyadmin%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/) <br>
+ を参考にし二つの設定ファイルをシンボリックリンクでつなげた
+・http://VM上UbuntuのIP/phpmyadmin にアクセスし、rootでログイン
