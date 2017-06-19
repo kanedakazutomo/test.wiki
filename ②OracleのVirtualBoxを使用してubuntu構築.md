@@ -18,7 +18,8 @@
 　＞プロミスキャスモードの設定を行っておらず接続がうまくいかなかったが、<br>
 　　slackを通じアドバイスを受け解決<br>
 ・VirtualBox上の環境設定にて、ホストオンリーネットワークの設定を行った<br> 
-　参考サイト<http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915> を参考に操作を進めた<br>
+　参考サイト<http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915> <br>
+　を参考に操作を進めた<br>
 　＞ホストオンリーネットワークの作成が行われておらず接続がうまくいかなかったが、<br>
 　　上記と同様にslackを通じアドバイスを受け解決
 ## VM上UbuntuにWindows側のTeratermでログイン
