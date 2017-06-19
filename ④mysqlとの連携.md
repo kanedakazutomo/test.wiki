@@ -1,9 +1,8 @@
-## ④mysqlとの連携
-### phpとmysqlの連携確認
+## phpとmysqlの連携確認
 ・phpinfoの実行結果によりphpとmysqlが連携しているのかを確認<br>
 　phpとmysqlが連携されている場合、phpinfo実行結果にmysqlライブラリが表示される<br>
 　phpとmysqlが連携されていない場合、php.iniを編集し連携させる
-### phpmyadminのダウンロード
+## phpmyadminのダウンロード
 ・wgetコマンドで、WebサイトからphpMyAdmin-4.7.1-all-languages.tar.gzをダウンロード<br>
 　＞ダウンロード後ファイルをsudo tar zxvf コマンドで解凍しようとしたができなかったため断念(後に原因発覚)<br>
 　※エラーメッセージ<br>
@@ -14,5 +13,5 @@
 　　原因：wgetコマンド指定時のURLに誤りがあったため<br>
 ・apt-get update→apt-get installコマンドでphpadminをダウンロード<br>
 ・ダウンロード後phpadminディレクトリをmv -v work/ phpadmin/ wwwで移動
-### phpadminの設定
+## phpadminの設定
 ・参考サイト(http://zaka-think.com/linux/ubuntu/ubuntu%E3%81%A7phpmyadmin%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/) 
