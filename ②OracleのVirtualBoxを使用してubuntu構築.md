@@ -1,11 +1,14 @@
 ## VirtualBoxのダウンロード
-・ダウンロードページ<http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp><br>　より、「Oracle VM VirtualBox Base Packages」の「 Windows Installer」を選択しVirtualBox5.1.22.をダウンロード<br>
-　＞ダウンロードの際、どのタイプを選択すべきか判断がつかず、佐藤さんにアドバイスをもらい解決<br>
-　参考サイト<https://eng-entrance.com/virtualbox-install> を参考に操作を進め、インストール
+・ダウンロードページ<br>
+<http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp><br>　より、「Oracle VM VirtualBox Base Packages」の「 Windows Installer」を選択しVirtualBox5.1.22.をダウンロード<br>
+　＞ダウンロードの際、どのタイプを選択すべきか判断がつかず、<br>
+　　佐藤さんにアドバイスをもらい解決<br>
+・参考サイト<https://eng-entrance.com/virtualbox-install>を参考に操作を進め、インストール
 ## Ubuntuのダウンロード
 ・Ubuntuの公式サイトからisoファイル 64bit版<https://www.ubuntu.com/download/desktop> をダウンロード
 ## VMの作成
-・参考サイト<http://sicklylife.hatenablog.com/entry/2016/11/28/210512> を参考に操作を進め、VirtualBox上で各設定を行った<br>
+・参考サイト<http://sicklylife.hatenablog.com/entry/2016/11/28/210512> を参考に操作を進め、<br>
+　VirtualBox上で各設定を行った<br>
 　＞操作に従いVMを作成したが、Ubuntuが起動しない問題が発生しファイルサイズを確認<br>
 　　ダウンロード自体が失敗していることが発覚し、再度ダウンロードし解決
 ## ネットワーク設定
@@ -17,7 +20,8 @@
 ## VM上UbuntuにWindows側のTeratermでログイン
 ・VM上Ubuntuを起動<br>
 ・Ctrl + Alt + T でターミナルを起動<br>
-・参考サイト<http://qiita.com/a_k0406/items/660e686285ead5ac93f4> を参考にubuntuにSSHをインストールし接続できるようにした<br>
+・参考サイト<http://qiita.com/a_k0406/items/660e686285ead5ac93f4> <br>
+　を参考にubuntuにSSHをインストールし接続できるようにした<br>
 ・ifconfigコマンドで得たVM上ubuntuのIPアドレスを使いWindows側のteratermと接続
 ## /usr/localにaaaa.txtの作成
 ・UbuntuにTeratermでログイン後、 mkdirコマンドでディレクトリ作成<br>
