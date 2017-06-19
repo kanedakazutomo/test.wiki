@@ -5,7 +5,8 @@
 　　(GitHubで二重認証設定しているとhttpsではリポジトリごとの<br>
 　　 アクセストークンを生成する必要がある)<br>
 ・VMのUbuntuにapt-get install gitでgitをインストール<br>
-・上記サイトを参考にUbuntu内に新規ディレクトリを作成、Gitリポジトリに変換しローカルリポジトリとする<br>
+・上記サイトを参考にUbuntu内に新規ディレクトリを作成、<br>
+　Gitリポジトリに変換しローカルリポジトリとする<br>
 ## GitHubにSSH接続
 ・参考サイト<http://monsat.hatenablog.com/entry/generating-ssh-keys-for-github> を参考にSSH認証の公開鍵と秘密鍵を作成<br>
 ・/home/ubuntutest/.ssh/内でid_rsa.pubの中身を全てコピー<br>
