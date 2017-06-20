@@ -1,11 +1,19 @@
+# 課題内容
+②で構築したubuntuにapache2.4とphp7、mysql5.7をinstallして連携する<br>
+サーバールートにindex.phpファイルを置き、phpinfoの実行結果を表示する<br>
+# 作業内容
 ## apache、php、MYSQLのinstall
-・[参考サイト1](https://www.deep-deep.jp/blog_engineer/archives/4275)<br> 
-　のインストール作業を参考にapt-get update→apt-get installコマンドで<br>
-　各パッケージをインストール<br>
+1.キーワード検索「Apache2.4 PHP7 MySQL5.7 ubuntu」を実施し、見つけた[参考サイト1](https://www.deep-deep.jp/blog_engineer/archives/4219)<br> 
+　のインストール作業を参考にし、Ubuntuのターミナルで各パッケージをインストール<br>
 　【実行コマンド】<br>
-　　*sudo apt-get install ssh*<br>
-　　*sudo apt-get install openssh-server*<br>
-　　*ifconfig*<br>
+　　*sudo apt-get -y upgrade*<br>
+　　*sudo apt-get -y install python-software-properties*<br>
+　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
+　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
+　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
+　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
+　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
+　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
   ＞参考サイト1の設定については行えなかったが、その後必要ないことが発覚
 ## apache、phpの連携
 　＞インストール後の設定をどのようにすればApacheとphpが連携するのかわからず、<Br>
