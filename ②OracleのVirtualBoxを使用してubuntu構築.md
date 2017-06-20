@@ -50,12 +50,13 @@
 　【設定内容】<br>
 　　・ホストオンリーネットワークの追加<br>
 　　  ホストオンリーネットワークがない場合には、ホストオンリーネットワークを追加します。<br>
-　　　「ホストオンリーネットワークの編集」を選択し、IPv4アドレス、IPv4ネットマスクの設定<br>
+　　 「ホストオンリーネットワークの編集」を選択し、IPv4アドレス、IPv4ネットマスクの設定<br>
 　　　及びDHCPサーバーの有効化設定を実施しました。
 ## VM上UbuntuにWindows側のTeratermでログイン
 1.VM上Ubuntuを起動しました。<br>
 2.Ctrl + Alt + T でターミナルを起動しました。<br>
-3.[参考サイト4](http://qiita.com/a_k0406/items/660e686285ead5ac93f4)を参考にし、ubuntuにSSHをインストールしTeratermとSSH接続できるようにしました。<br>
+3.[参考サイト4](http://qiita.com/a_k0406/items/660e686285ead5ac93f4)を参考にし、ubuntuにSSHをインストールし<br>
+　TeratermとSSH接続できるようにしました。<br>
 4.ifconfigコマンドで得たVM上ubuntuのIPアドレスを使いWindows側のteratermと接続
 ## /usr/localにaaaa.txtの作成
 1.UbuntuにTeratermでログイン後、 mkdirコマンドでディレクトリ作成<br>
