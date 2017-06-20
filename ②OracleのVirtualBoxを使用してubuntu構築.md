@@ -34,8 +34,9 @@
 ## ネットワーク設定
 　>>プロミスキャスモードの設定、ホストオンリーネットワークの作成が行われておらず<br>
 　　TeratermとのSSH接続がうまくいきませんでした。<br>
-　　slackを通じアドバイスを受け、[参考サイト3](http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915)を参考にし解決しました。
-1.VirtualBox上で、作成したVMを選択し、設定画面を開き、[参考サイト3](http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915)を参考にし、下記設定を実施しました。<br>
+　　slackを通じアドバイスを受け、[参考サイト3](http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915)を参考にし解決しました。<br>
+1.VirtualBox上で、作成したVMを選択し、設定画面を開き、<br>
+　[参考サイト3](http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915)を参考にし、下記設定を実施しました。<br>
 　【設定内容】<br>
 　　・二つのネットワークアダプターを有効化(NAT、ホストオンリーアダプター)<br>
      NAT<br>
