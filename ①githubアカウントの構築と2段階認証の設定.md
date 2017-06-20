@@ -8,11 +8,15 @@
 3.Winauth.exe実行画面から、上記の参考サイトを参考に操作を進め、6桁のワンタイム<br>
 　パスワードを獲得しました。<br>
 　※ただし、「Add」ボタン押下後には「google」ではなく「Authenticator」を選択しました。<br>
-4.キーワード検索「github 二段階認証」を実施し、見つけた[参考サイト](http://qiita.com/katsukii/items/9773e9cfea7d929fcf9c) を参考にGithubでの設定を進めました。<br>
-5.Githubセキュリティ設定画面でTwo-factor authenticationをonに編集し「Set up using an app」を選択しました。<br>
-6.「Set up using an app」選択後画面で、上記で獲得した6桁のワンタイムパスワードを入力し設定を完了しました。<br>
-　※ワンタイムパスワードは時間で変化するため、最新のものを使用すよう気をつける必要があります。<br>
-7.Githubセキュリティ設定画面でTwo-factor authenticationのstatusがonであることを確認しました。
+4.キーワード検索「github 二段階認証」を実施し、見つけた[参考サイト](http://qiita.com/katsukii/items/9773e9cfea7d929fcf9c) を参考にGithubでの設定<br>
+　を進めました。<br>
+5.Githubセキュリティ設定画面でTwo-factor authenticationをonに編集し「Set up using an app」<br>
+　を選択しました。<br>
+6.「Set up using an app」選択後画面で、上記で獲得した6桁のワンタイムパスワードを入力し<br>
+　設定を完了しました。<br>
+　※ワンタイムパスワードは時間で変化するため、最新のものを使う必要があります。<br>
+7.Githubセキュリティ設定画面でTwo-factor authenticationのstatusがonであること<br>
+　を確認しました。
 ## slackへのアクセス
 1.キーワード検索「slack」を実施し、手順に従いアカウントを作成しました。<br>
 2.メールアドレスを佐藤さんに送付し、招待メールを受けログインを実施しました。<br>
