@@ -57,7 +57,16 @@
 2.Ctrl + Alt + T でターミナルを起動しました。<br>
 3.[参考サイト4](http://qiita.com/a_k0406/items/660e686285ead5ac93f4)を参考にし、ubuntuにSSHをインストールし<br>
 　TeratermとSSH接続できるようにしました。<br>
-4.ifconfigコマンドで得たVM上ubuntuのIPアドレスを使いWindows側のteratermと接続
+　【実行コマンド】<br>
+　　*sudo apt-get install ssh*<br>
+　　*sudo apt-get install openssh-server*<br>
+　　*ifconfig*<br>
+4.ifconfigコマンドで得たVM上ubuntuのIPアドレスにWindows側のteratermからSSH接続<br>
 ## /usr/localにaaaa.txtの作成
-1.UbuntuにTeratermでログイン後、 mkdirコマンドでディレクトリ作成<br>
-2.sudo touch aaaa.txtでファイル作成
+1.UbuntuにTeratermでログイン後、 mkdirコマンドでディレクトリを作成しました。<br>
+　【実行コマンド】<br>
+　　*mkdir -p usr/local*<br>
+2.touchコマンドでファイルを作成しました。<br>
+　【実行コマンド】<br>
+　　*sudo touch aaaa.txt*<br>
+　　*ls -l*<br>
