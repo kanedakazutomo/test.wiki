@@ -2,6 +2,10 @@
 ・[参考サイト1](https://www.deep-deep.jp/blog_engineer/archives/4275)<br> 
 　のインストール作業を参考にapt-get update→apt-get installコマンドで<br>
 　各パッケージをインストール<br>
+　【実行コマンド】<br>
+　　*sudo apt-get install ssh*<br>
+　　*sudo apt-get install openssh-server*<br>
+　　*ifconfig*<br>
   ＞参考サイト1の設定については行えなかったが、その後必要ないことが発覚
 ## apache、phpの連携
 　＞インストール後の設定をどのようにすればApacheとphpが連携するのかわからず、<Br>
