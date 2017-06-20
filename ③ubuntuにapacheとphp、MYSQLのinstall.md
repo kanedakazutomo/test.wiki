@@ -4,16 +4,25 @@
 # 作業内容
 ## apache、php、MYSQLのinstall
 1.キーワード検索「Apache2.4 PHP7 MySQL5.7 ubuntu」を実施し、見つけた[参考サイト1](https://www.deep-deep.jp/blog_engineer/archives/4219)<br> 
-　のインストール作業を参考にし、Ubuntuのターミナルで各パッケージをインストール<br>
+　のインストール作業を参考にし、Ubuntuのターミナルで各パッケージをインストールしました。<br>
+　・Apache 2.4
 　【実行コマンド】<br>
-　　*sudo apt-get -y upgrade*<br>
-　　*sudo apt-get -y install python-software-properties*<br>
-　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
-　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
-　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
-　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
-　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
-　　* sudo apt-add-repository ppa:ondrej/apache2*<br>
+　　*sudo apt-get upgrade*<br>
+　　*sudo apt-get install python-software-properties*<br>
+　　*sudo apt-add-repository ppa:ondrej/apache2*<br>
+　　*sudo apt-get update*<br>
+　　*sudo apt-cache policy apache2*<br>
+　　*sudo apt-get install apache2*<br>
+　　sudo service apache2 start*<br>
+　php
+　【実行コマンド】<br>
+　　*sudo apt-add-repository ppa:ondrej/php*<br>
+　　*sudo apt-get update*<br>
+　　*sudo apt-cache policy php7.0*<br>
+　　*sudo apt-get -y install php7.0*<br>
+　　*sudo apt-cache policy apache2*<br>
+　　*sudo apt-get install apache2*<br>
+　　sudo service apache2 start*<br>
   ＞参考サイト1の設定については行えなかったが、その後必要ないことが発覚
 ## apache、phpの連携
 　＞インストール後の設定をどのようにすればApacheとphpが連携するのかわからず、<Br>
