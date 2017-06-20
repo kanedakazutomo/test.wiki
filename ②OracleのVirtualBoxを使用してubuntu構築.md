@@ -2,16 +2,15 @@
 1.[ダウンロードページ](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp) より、「Oracle VM VirtualBox Base Packages」の「 Windows Installer」を選択し<br>
 　VirtualBox5.1.22.をダウンロードしました。<br>
 　>>ダウンロードの際に、どのパッケージをダウンロードすべきか判断できませんでしたが、<br>
-　　佐藤さんにアドバイスをもらい、解決<br>
+　　佐藤さんにアドバイスをもらい、解決しました。<br>
 ・[参考サイト](https://eng-entrance.com/virtualbox-install)を参考に操作を進め、インストールしました。
 ## Ubuntuのダウンロード
-・Ubuntuの公式サイトから[isoファイル 64bit版](https://www.ubuntu.com/download/desktop)<br>
-　をダウンロードしました。
+・Ubuntuの公式サイトから[isoファイル 64bit版](https://www.ubuntu.com/download/desktop) をダウンロードしました。
 ## VMの作成
 ・[参考サイト](http://sicklylife.hatenablog.com/entry/2016/11/28/210512) を参考に操作を進め、<br>
-　VirtualBox上で各設定を行った<br>
-　>>操作に従いVMを作成したが、Ubuntuが起動しない問題が発生しファイルサイズを確認<br>
-　　ダウンロード自体が失敗していることが発覚し、再度ダウンロードし解決
+　VirtualBox上で各設定を行いました。<br>
+　>>操作に従いVMを作成しましたが、Ubuntuが起動しませんでした。。ダウンロードしたisoファイルのサイズを確認すると<br>
+　　ダウンロード自体が失敗していることが発覚し、再度ダウンロードを実施し解決しました。
 ## ネットワーク設定
 ・VMの設定で二つのネットワークアダプターを有効化(NAT、ホストオンリー)<br>
 　＞プロミスキャスモードの設定を行っておらず接続がうまくいかなかったが、<br>
