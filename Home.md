@@ -1,8 +1,8 @@
 # 新人教育スプリント１まとめ
-## ①githubアカウントの構築と2段階認証の設定
-## ②OracleのVirtualBoxを使用してubuntu構築
-## ③ubuntuにapacheとphp、MYSQLのinstall
-## ④mysqlとの連携
-## ⑤自分のアカウントに新規リポジトリを構築して、③で作成した<br>　index.phpをmasterに登録する
-## ⑥ブランチを切って、index.phpの中身を編集
-## ⑦Pullrequestを出して、変更内容を確認しマージする
+## [①githubアカウントの構築と2段階認証の設定](https://github.com/kanedakazutomo/test/wiki/%E2%91%A0github%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%A7%8B%E7%AF%89%E3%81%A82%E6%AE%B5%E9%9A%8E%E8%AA%8D%E8%A8%BC%E3%81%AE%E8%A8%AD%E5%AE%9A)
+## [②OracleのVirtualBoxを使用してubuntu構築](https://github.com/kanedakazutomo/test/wiki/%E2%91%A1Oracle%E3%81%AEVirtualBox%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%A6ubuntu%E6%A7%8B%E7%AF%89)
+## [③ubuntuにapacheとphp、MYSQLのinstall](https://github.com/kanedakazutomo/test/wiki/%E2%91%A2ubuntu%E3%81%ABapache%E3%81%A8php%E3%80%81MYSQL%E3%81%AEinstall)
+## [④mysqlとの連携](https://github.com/kanedakazutomo/test/wiki/%E2%91%A3mysql%E3%81%A8%E3%81%AE%E9%80%A3%E6%90%BA)
+## [⑤自分のアカウントに新規リポジトリを構築して、③で作成した<br>　index.phpをmasterに登録する](https://github.com/kanedakazutomo/test/wiki/%E2%91%A4%E8%87%AA%E5%88%86%E3%81%AE%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AB%E6%96%B0%E8%A6%8F%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%82%92%E6%A7%8B%E7%AF%89%E3%81%97%E3%81%A6%E3%80%81%E2%91%A2%E3%81%A7%E4%BD%9C%E6%88%90%E3%81%97%E3%81%9F-index.php%E3%82%92master%E3%81%AB%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B)
+## [⑥ブランチを切って、index.phpの中身を編集](https://github.com/kanedakazutomo/test/wiki/%E2%91%A5%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%82%92%E5%88%87%E3%81%A3%E3%81%A6%E3%80%81index.php%E3%81%AE%E4%B8%AD%E8%BA%AB%E3%82%92%E7%B7%A8%E9%9B%86)
+## [⑦Pullrequestを出して、変更内容を確認しマージする](https://github.com/kanedakazutomo/test/wiki/%E2%91%A6Pullrequest%E3%82%92%E5%87%BA%E3%81%97%E3%81%A6%E3%80%81%E5%A4%89%E6%9B%B4%E5%86%85%E5%AE%B9%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%97%E3%83%9E%E3%83%BC%E3%82%B8%E3%81%99%E3%82%8B)
