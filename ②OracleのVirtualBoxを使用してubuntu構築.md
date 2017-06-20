@@ -3,11 +3,21 @@
 　選択しVirtualBox5.1.22.をダウンロードしました。<br>
 　>>ダウンロードの際に、どのパッケージをダウンロードすべきか判断できませんでしたが、<br>
 　　佐藤さんにアドバイスをもらい、解決しました。<br>
-・[参考サイト](https://eng-entrance.com/virtualbox-install)を参考に操作を進め、VirtualBoxをインストールしました。
+2.[参考サイト1](https://eng-entrance.com/virtualbox-install)を参考に操作を進め、VirtualBoxをインストールしました。
 ## Ubuntuのダウンロード
-・Ubuntuの公式サイトから[isoファイル 64bit版](https://www.ubuntu.com/download/desktop) をダウンロードしました。
+1.Ubuntuの公式サイトから[isoファイル 64bit版](https://www.ubuntu.com/download/desktop) をダウンロードしました。
 ## VMの作成
-・[参考サイト](http://sicklylife.hatenablog.com/entry/2016/11/28/210512) を参考に操作を進め、VirtualBox上で各設定を行いました。<br>
+1.[参考サイト2](http://sicklylife.hatenablog.com/entry/2016/11/28/210512) を参考に操作を進め、VirtualBox上での設定を実施しました。<br>
+　【設定内容】<br>
+　　a.VMの名前　→　他のVMと区別できれば、どのようなものでも構いません<br>
+　　b.OSタイプとバージョン　→　「タイプ：Linux」、「バージョン：Ubuntu 64bit」を選択しました。<br>
+　　c.メモリーサイズ　→　「2048 MB」に設定しました。<br>
+　　d.ハードディスク　→　「仮想ハードディスクを追加しない」を選択しました。<br>
+2.上記設定後、VM上設定画面で「作成」を選択し、VMを作成しました。<br>
+## VMにUbuntuをインストール
+1.Ubuntuインストールのために、作成後VMの設定を参考サイト2を参考にし実施しました。<br>
+　【設定内容】<br>
+　　a.
 　>>操作に従いVMを作成しましたが、Ubuntuが起動しませんでした。。ダウンロードしたisoファイルのサイズを確認すると<br>
 　　ダウンロード自体が失敗していることが発覚し、再度ダウンロードを実施し解決しました。
 ## ネットワーク設定
