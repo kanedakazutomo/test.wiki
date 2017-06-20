@@ -1,3 +1,9 @@
+# 課題内容
+OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをインストールする<br>
+出来上がったubuntuにwindows側のTeratermでログインし、<br>
+/usr/local<br>
+直下に0バイトのaaaa.txtというファイルを作成する<br>
+# 作業内容
 ## VirtualBoxのダウンロード
 1.[ダウンロードページ](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html?ssSourceSiteId=otnjp) より、「Oracle VM VirtualBox Base Packages」の「 Windows Installer」を<br>
 　選択しVirtualBox5.1.22.をダウンロードしました。<br>
