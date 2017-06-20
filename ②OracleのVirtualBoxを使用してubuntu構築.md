@@ -16,7 +16,7 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 1.[参考サイト2](http://sicklylife.hatenablog.com/entry/2016/11/28/210512) を参考に操作を進め、VirtualBox上での設定を実施しました。<br>
 　【設定内容】<br>
 　　・VMの作成<br>
-　　　a.VMの名前　→　他のVMと区別できれば、どのようなものでも構いません<br>
+　　　a.VMの名前　→　他のVMと区別できれば、どのようなものでも構いません。<br>
 　　　b.OSタイプとバージョン　→　「タイプ：Linux」<br>
 　　　　　　　　　　　　　　　　 「バージョン：Ubuntu 64bit」を選択しました。<br>
 　　　c.メモリーサイズ　→　「2048 MB」に設定しました。<br>
