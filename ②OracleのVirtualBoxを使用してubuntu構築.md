@@ -62,6 +62,7 @@
 　　*sudo apt-get install openssh-server*<br>
 　　*ifconfig*<br>
 4.ifconfigコマンドで得たVM上ubuntuのIPアドレスにWindows側のteratermからSSH接続<br>
+　※ユーザー名、パスフレーズはVMに設定したものと一致します。
 ## /usr/localにaaaa.txtの作成
 1.UbuntuにTeratermでログイン後、 mkdirコマンドでディレクトリを作成しました。<br>
 　【実行コマンド】<br>
