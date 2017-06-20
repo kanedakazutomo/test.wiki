@@ -1,8 +1,10 @@
 ## githubアカウントの構築
 ・[参考サイト](https://techacademy.jp/magazine/6235) を参考にgithubにアカウントを作成しました。
 ## 2段階認証の設定
-・キーワード検索「winauth 使い方」を実施し、見つけた[参考サイト](http://dev.classmethod.jp/cloud/aws/winauth/) を参考にWinAuth-3.5.1をダウンロードしました。<br>
-　Windowsスタートメニューから「winauth」でプログラム検索を実施し、「WinAuth-3.5.1.zip」内の「WinAuth.exe」を実行しました。<br>
+・キーワード検索「winauth 使い方」を実施し、見つけた[参考サイト](http://dev.classmethod.jp/cloud/aws/winauth/) を参考にWinAuth-3.5.1をダウ<br>
+　ンロードしました。<br>
+　Windowsスタートメニューから「winauth」でプログラム検索を実施し、「WinAuth-3.5.1.zip」<br>
+　内の「WinAuth.exe」を実行しました。<br>
 　Winauth.exe実行画面から、上記の参考サイトを参考に操作を進め、6桁のワンタイムパスワードを獲得しました。<br>
 　※ただし、「Add」ボタン押下後には「google」ではなく「Authenticator」を選択しました。
 ・キーワード検索「github 二段階認証」を実施し、見つけた[参考サイト](http://qiita.com/katsukii/items/9773e9cfea7d929fcf9c) を参考にGithubでの設定を進めました。<br>
