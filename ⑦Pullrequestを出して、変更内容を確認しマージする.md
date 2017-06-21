@@ -9,7 +9,7 @@ masterに変更内容が反映されたことを確認する<br>
 　GitHubのpull requestを出したいブランチページに移動しました。<br>
 　移動先画面にある緑の「Compare & pull request」を選択しました。<br>
 2.表示されるコメント欄に変更点をコメントし、「Create pull request」ボタンを押下しました。<br>
-　※ボタン押下前にどのブランチからどのブランチにpull requestするか確認する必要があります。
+※ボタン押下前にどのブランチからどのブランチにpull requestするか確認する必要があります。
 ## マージする
 1.Github上で、該当のpullrequestに対しての佐藤さんからのコメント内容を確認しました。<br>
 2.佐藤さんにコメントを返し、「Merge pull request」ボタンを押下しマージしました。
