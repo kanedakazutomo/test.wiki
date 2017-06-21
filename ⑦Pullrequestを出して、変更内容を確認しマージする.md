@@ -1,3 +1,8 @@
+# 課題内容
+⑥で切ったブランチからmasterに対してpullrequestを出す<br>
+該当のpullrequestに対し、コメントをつけるので、内容を確認してコメントを返しマージする<br>
+masterに変更内容が反映されたことを確認する<br>
+# 作業内容
 ## Pullrequestを出す
 ・参考サイト<http://qiita.com/samurairunner/items/7442521bce2d6ac9330b> を参考にし、<br>
 　GitHub上でpullrequestを出す<br>
