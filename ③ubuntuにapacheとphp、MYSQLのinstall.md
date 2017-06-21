@@ -5,7 +5,7 @@
 ## apache、php、MYSQLのinstall
 1.キーワード検索「Apache2.4 PHP7 MySQL5.7 ubuntu」を実施し、見つけた[参考サイト1](https://www.deep-deep.jp/blog_engineer/archives/4219)<br> 
 　のインストール作業を参考にし、Ubuntuのターミナルで各パッケージをインストールしました。<br>
-　・Apache 2.4
+　・Apache 2.4<br>
 　【実行コマンド】<br>
 　　*sudo apt-get upgrade*<br>
 　　*sudo apt-get install python-software-properties*<br>
@@ -13,24 +13,49 @@
 　　*sudo apt-get update*<br>
 　　*sudo apt-cache policy apache2*<br>
 　　*sudo apt-get install apache2*<br>
-　　sudo service apache2 start*<br>
-　php
+　　*sudo service apache2 start*<br>
+    ※サーバ起動確認として、ブラウザで「http://VMのubuntuのIP」ページをチェックしました。<br>
+　　　起動していると下記画像のように表示されます。<br>
+　　　[画像6.21Apache2起動確認]<br>
+　・php<br>
 　【実行コマンド】<br>
 　　*sudo apt-add-repository ppa:ondrej/php*<br>
 　　*sudo apt-get update*<br>
-　　*sudo apt-cache policy php7.0*<br>
-　　*sudo apt-get -y install php7.0*<br>
-　　*sudo apt-cache policy apache2*<br>
-　　*sudo apt-get install apache2*<br>
-　　sudo service apache2 start*<br>
-  ＞参考サイト1の設定については行えなかったが、その後必要ないことが発覚
+　　*sudo apt-cache policy php*<br>
+　　*sudo apt-get -y install php*<br>
+　　*sudo apt-get -y install php7-mysql php-gd php-mbstring*<br>
+　　*sudo service apache2 restart*<br>
+　　*sudo apt-cache search php-\**<br>
+　・MYSQL<br>
+　【実行コマンド】<br>
+　　*cd /usr/local/src*<br>
+　　*sudo wget http://dev.mysql.com/get/mysql-apt-config_0.7.3-1_all.deb*<br>
+　　*sudo dpkg -i mysql-apt-config_0.7.3-1_all.deb*<br>
+    ※画面が立ち上がるので、<br>
+　　　=====================================<br>
+　　　MySQL Server (Currently selected: mysql-5.7)<br>
+　　　を選択<br>
+　　　↓<br>
+　　　Ok<br>
+　　　=====================================<br>
+　　　と選択しました。<br>
+　　*sudo apt-get update*<br>
+　　*sudo apt-cache policy mysql-server*<br>
+　　*sudo apt-get install mysql-server*<br>
+　　*sudo /etc/init.d/mysql start*<br>
+2.インストール確認として下記コマンドを実行しました。<br>
+　　【実行コマンド】<br>
+　　　*dpkg -l apache2*<br>
+　　　*dpkg -l php*<br>
+　　　*dpkg -l mysql-server*<br>
 ## apache、phpの連携
-　＞インストール後の設定をどのようにすればApacheとphpが連携するのかわからず、<Br>
-　　時間を費やしてしまい、アドバイスを受けWinscpをインストールし、ubuntu内の<br>
-　　構造の把握を行い、理解度を深めた<br>
-　　キーワード検索を行い、[参考サイト2](http://qiita.com/hal1437/items/a601236d9d3b8f98d097)にあるように、<br>
-　　インストールの順番により、ほとんど自動で設定が行われることがわかり解決
+　>>インストール後の設定をどのようにすればApacheとphpが連携するのかわかりませんでした。<Br>
+　　佐藤さんのアドバイスを受け、WindowsでWinscpをインストールし、ホストとVMを接続しubuntu内の<br>
+　　構造の把握を行い、理解度を深めました。<br>
+　　[参考サイト2](http://qiita.com/hal1437/items/a601236d9d3b8f98d097)にあるように、<br>
+　　インストールの順番により、ほとんど自動で設定が行われることがわかり解決しました。
 ## php+apache動作確認
-・[参考サイト2](http://qiita.com/hal1437/items/a601236d9d3b8f98d097) を参考に、<br>
-　/var/www/htmlにphpinfo実行ファイルを作成<br>
-・http://VM上UbuntuのIP/phpinfo実行ファイル名 にアクセス。現在使用しているphpの詳細情報を閲覧
+1.[参考サイト2](http://qiita.com/hal1437/items/a601236d9d3b8f98d097) を参考にし、<br>
+　/var/www/htmlにphpinfo実行ファイル index.phpを作成<br>
+2.http://VM上UbuntuのIP/index.php にアクセスし、現在使用しているphpの詳細情報を閲覧しました。<br>
+[画像phpinfo実行結果]
