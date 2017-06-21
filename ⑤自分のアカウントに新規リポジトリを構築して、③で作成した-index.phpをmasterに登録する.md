@@ -12,8 +12,6 @@ masterブランチに、③で作成したindex.phpを登録する
 　　d.「gitignore」や「license」の項目については、Noneを選択しました。<br>
 　必要項目の入力を終え「Create repository」を選択し、リポジトリを作成しました。<br>
 2.Githubでのリポジトリ作成後画面でURL項目をSSH接続方式にし、作成したリポジトリのURLを確認しました。<br>
-　(GitHubで二重認証設定しているとhttpsではリポジトリごとの<br>
-　　 アクセストークンを生成する必要があります。)<br>
 3.VMのUbuntuにgitをインストールしました。<br>
 　【実行コマンド】<br>
 　　*sudo apt install git*<br>
