@@ -3,14 +3,22 @@
 masterブランチに、③で作成したindex.phpを登録する
 # 作業内容
 ## 新規リポジトリの構築
-・[参考サイト1](https://techacademy.jp/magazine/6235) を参考にGitHubに新規リポジトリを構築<br>
-　※「Initialize this repository with a README」にチェックを入れず、作成<br>
-　　作成後URL項目をSSH接続方式にし、URLを確認しておく<br>
-　　(GitHubで二重認証設定しているとhttpsではリポジトリごとの<br>
-　　 アクセストークンを生成する必要がある)<br>
-・VMのUbuntuにapt-get install gitでgitをインストール<br>
-・上記サイトを参考にUbuntu内に新規ディレクトリを作成、<br>
-　Gitリポジトリに変換しローカルリポジトリとする<br>
+1.[参考サイト1](https://techacademy.jp/magazine/6235) を参考にし、リポジトリを作成しました。<br>
+　GitHubにログインした状態で、「New Repository」を選択し<br>
+　次に表示される画面で、「Repository name」を入力しました。
+　リポジトリの種類は「Public」を選択しました。
+　リポジトリの中にあらかじめREADMEファイルを作成しておく場合は<br>
+　「Initialize this repository with a README」にチェックを入れますが、<br>
+　今回はチェックをいれませんでした。<br>
+　gitignoreやlicenseの項目については、後で追加や変更ができるので、Noneを選択しました。<br>
+　必要項目の入力を終え「Create repository」を選択しリポジトリを作成しました。
+2.Githubでのリポジトリ作成後画面でURL項目をSSH接続方式にし、リポジトリのURLを確認しました。<br>
+　(GitHubで二重認証設定しているとhttpsではリポジトリごとの<br>
+　　 アクセストークンを生成する必要があります。)<br>
+3.VMのUbuntuにgitをインストールしました。<br>
+4.[参考サイト1](https://techacademy.jp/magazine/6235)を参考にVMのUbuntuに新規ディレクトリを作成しました。<br>
+　作成したディレクトリをGitリポジトリに変換しローカルリポジトリにしました。<br>
+
 ## GitHubにSSH接続
 ・[参考サイト2](http://monsat.hatenablog.com/entry/generating-ssh-keys-for-github) <br>
 　を参考にSSH認証の公開鍵と秘密鍵を作成<br>
