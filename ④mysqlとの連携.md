@@ -1,3 +1,7 @@
+# 課題内容
+③でインストールしたphpとmysqlを連携し、phpでmysqlが動かせる環境を構築する<br>
+連携確認の為、phpmyadminをinstallして設定する
+# 作業内容
 ## phpとmysqlの連携確認
 ・phpinfoの実行結果によりphpとmysqlが連携しているのかを確認<br>
 　phpとmysqlが連携されている場合、phpinfo実行結果にmysqlライブラリが表示される<br>
