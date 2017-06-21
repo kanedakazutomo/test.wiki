@@ -66,12 +66,10 @@ masterブランチに、③で作成したindex.phpを登録する
 3.TeratermからubuntuにログインしGithubとローカルリポジトリのSSH接続を確認しました。<br>
 【実行コマンド】<br>
 　　*ssh -T git@github.com*<br>
+　　　※接続が成功していると下記のような表示が出ます。
+　　　=====================================<br>
+　　　Hi kanedakazutomo! You've successfully authenticated, <br>
+　　　but GitHub does not provide shell access.<br>
+　　　=====================================<br>
 ## index.phpをmasterに登録
-・ローカルリポジトリでgit remote add origin git@github.com:kanedakazutomo/test.gitにより<br>
-　リモートリポジトリにGitHubのリポジトリを指定<br>
-　(origin 後部分が上記で確認したSSH接続方式のURL) <br>
-・ローカルリポジトリの変更をsudo git push -u origin masterで<br>
-　リモートリポジトリへ反映させるためにプッシュ<br>
-　＞リモートリポジトリへpushできないという問題が発生したが、<br>
-　　エラーメッセージでのWeb検索により原因を把握<br>
-　　その後、改善策をキーワード検索「github ssh 設定」により発見し解決
+1.
