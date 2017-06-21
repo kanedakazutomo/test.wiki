@@ -33,4 +33,3 @@ echo "aaa"<br>
 　反映させるためにプッシュしました。<br>
 　【実行コマンド】<br>
 　　*git push -u origin sample001*<br>
-　　*vi index.php*<br>
