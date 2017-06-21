@@ -11,7 +11,8 @@ masterブランチに、③で作成したindex.phpを登録する
 　　c.「Initialize this repository with a README」にチェックをいれませんでした。<br>
 　　d.「gitignore」や「license」の項目については、Noneを選択しました。<br>
 　必要項目の入力を終え「Create repository」を選択し、リポジトリを作成しました。<br>
-2.Githubのリポジトリ作成後画面でURL項目をSSH接続方式にし、作成したリポジトリのURLを確認しました。<br>
+2.Githubのリポジトリ作成後画面でURL項目をSSH接続方式にし、<br>
+　作成したリポジトリのURLを確認しました。<br>
 3.VMのUbuntuにgitをインストールしました。<br>
 　【実行コマンド】<br>
 　　*sudo apt install git*<br>
