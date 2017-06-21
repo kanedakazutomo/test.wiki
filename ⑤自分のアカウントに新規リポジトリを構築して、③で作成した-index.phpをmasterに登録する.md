@@ -72,4 +72,7 @@ masterブランチに、③で作成したindex.phpを登録する
 　　　but GitHub does not provide shell access.<br>
 　　　=====================================<br>
 ## index.phpをmasterに登録
-1.
+1.ubuntu上のローカルリポジトリからの変更をGithubのリモートリポジトリへ
+　反映させるためにプッシュしました。
+　【実行コマンド】
+　　*sudo git push -u origin master*
