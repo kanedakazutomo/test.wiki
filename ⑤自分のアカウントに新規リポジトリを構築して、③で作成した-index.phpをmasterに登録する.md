@@ -1,3 +1,7 @@
+# 課題内容
+自身アカウントに新規のpublicリポジトリを作成し<br>
+masterブランチに、③で作成したindex.phpを登録する
+# 作業内容
 ## 新規リポジトリの構築
 ・参考サイト<https://techacademy.jp/magazine/6235> を参考にGitHubに新規リポジトリを構築<br>
 　※「Initialize this repository with a README」にチェックを入れず、作成<br>
