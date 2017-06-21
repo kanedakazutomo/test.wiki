@@ -69,4 +69,4 @@
 　　　=====================================<br><br>
 2.「http:// VM上UbuntuのIP/index.php」にアクセスし、現在使用しているphpの<br>
 　詳細情報を閲覧しました。<br>
-[画像phpinfo実行結果]
+https://github.com/kanedakazutomo/test/blob/sample002/2017%206%E6%9C%88%E7%A0%94%E4%BF%AE%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%E7%94%BB%E5%83%8F/6.13phpinfo%E5%AE%9F%E8%A1%8C%E7%B5%90%E6%9E%9C1.png
