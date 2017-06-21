@@ -23,10 +23,14 @@ echo "aaa"<br>
 1.必要な編集作業を行った後、git add、git commitコマンドで<br>
 　ローカルリポジトリに変更をコミットしました。<br>
 　【実行コマンド】<br>
-　　*git clone git@github.com:kanedakazutomo/test.git*<br>
-　　*git clone git@github.com:kanedakazutomo/test.git*<br>
-　　*git clone git@github.com:kanedakazutomo/test.git*<br>
-　　*git clone git@github.com:kanedakazutomo/test.git*<br>
-　　*git clone git@github.com:kanedakazutomo/test.git*<br>
+　　*cp index.php index2.php*<br>
+　　*vi index.php*<br>
+　　*git add index.php*<br>
+　　*git add index2.php*<br>
+　　*git commit -m branch*<br>
+　　*git push -u origin sample001*<br>
 2.ubuntu上のローカルリポジトリからの変更をGithubのリモートリポジトリへ<br>
 　反映させるためにプッシュしました。<br>
+　【実行コマンド】<br>
+　　*git push -u origin sample001*<br>
+　　*vi index.php*<br>
