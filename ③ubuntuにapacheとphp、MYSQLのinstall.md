@@ -3,8 +3,10 @@
 サーバールートにindex.phpファイルを置き、phpinfoの実行結果を表示する<br>
 # 作業内容
 ## apache、php、MYSQLのinstall
-1.キーワード検索「Apache2.4 PHP7 MySQL5.7 ubuntu」を実施し、見つけた[参考サイト1](https://www.deep-deep.jp/blog_engineer/archives/4219)<br> 
-　のインストール作業を参考にし、Ubuntuのターミナルで各パッケージをインストールしました。<br>
+1.キーワード検索「Apache2.4 PHP7 MySQL5.7 ubuntu」を実施し、<br>
+　見つけた[参考サイト1](https://www.deep-deep.jp/blog_engineer/archives/4219)<br> 
+　のインストール作業を参考にし、<br>
+　Ubuntuのターミナルで各パッケージをインストールしました。<br>
 　・Apache 2.4<br>
 　【実行コマンド】<br>
 　　*sudo apt-get upgrade*<br>
@@ -49,9 +51,10 @@
 　　　*dpkg -l php*<br>
 　　　*dpkg -l mysql-server*<br>
 ## apache、phpの連携
-　>>インストール後の設定をどのようにすればApacheとphpが連携するのかわかりませんでした。<Br>
-　　佐藤さんのアドバイスを受け、WindowsでWinscpをインストールし、ホストとVMを接続しubuntu内の<br>
-　　構造の把握を行い、理解度を深めました。<br>
+　>>インストール後の設定をどのようにすればApacheとphpが連携するのか<br>
+　　わかりませんでした。<Br>
+　　佐藤さんのアドバイスを受け、WindowsでWinscpをインストールし、ホストと<br>
+　　VMを接続しubuntu内の構造の把握を行い、理解度を深めました。<br>
 　　[参考サイト2](http://qiita.com/hal1437/items/a601236d9d3b8f98d097)にあるように、<br>
 　　インストールの順番により、ほとんど自動で設定が行われることがわかり解決しました。
 ## php+apache動作確認
