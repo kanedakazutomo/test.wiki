@@ -3,12 +3,14 @@
 連携確認の為、phpmyadminをinstallして設定する
 # 作業内容
 ## phpとmysqlの連携確認
-・phpinfoの実行結果によりphpとmysqlが連携しているのかを確認<br>
+1.phpinfoの実行結果によりphpとmysqlが連携しているのかを確認しました。<br>
 　phpとmysqlが連携されている場合、phpinfo実行結果にmysqlライブラリが表示される<br>
+　[画像phpinfo実行結果]
 　phpとmysqlが連携されていない場合、php.iniを編集し連携させる
 ## phpmyadminのダウンロード
-・wgetコマンドで、WebサイトからphpMyAdmin-4.7.1-all-languages.tar.gzをダウンロード<br>
-　＞ダウンロード後ファイルをsudo tar zxvf コマンドで解凍しようとしたができなかったため断念(後に原因発覚)<br>
+1.teratermからVMにログインし、Webサイトから<br>
+　phpMyAdmin-4.7.1-all-languages.tar.gzをダウンロード<br>
+　>>ダウンロード後ファイルをsudo tar zxvf コマンドで解凍しようとしたができなかったため断念(後に原因発覚)<br>
 　※エラーメッセージ<br>
 　　gzip: stdin: not in gzip format<br>
 　　tar: Child returned status 1<br>
