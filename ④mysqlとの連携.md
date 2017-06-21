@@ -19,7 +19,8 @@
 　>>ダウンロード後ファイルを tar zxvf コマンドで解凍しようとしましたが、<br>
 　　できませんでした。下記エラーメッセージからダウンロードが失敗していることが<br>
 　　わかりました。原因はwgetコマンド時の指定URLに誤りがあったためでした。<br>
-　　正しくは*https://files.phpmyadmin.net/phpMyAdmin/4.7.1/phpMyAdmin-4.7.1-all-languages.tar.gz*<br>
+　　正しくは下記URLでした。<br>
+　　https://files.phpmyadmin.net/phpMyAdmin/4.7.1/phpMyAdmin-4.7.1-all-languages.tar.gz<br>
 　※エラーメッセージ<br>
 　　gzip: stdin: not in gzip format<br>
 　　tar: Child returned status 1<br>
