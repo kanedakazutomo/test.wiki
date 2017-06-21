@@ -4,7 +4,7 @@
 # 作業内容
 ## phpとmysqlの連携確認
 1.③のphpinfoの実行結果によりphpとmysqlが連携しているのかを確認しました。<br>
-　phpとmysqlが連携されている場合、phpinfo実行結果にmysqlのライブラリが表示されます。<br>
+　phpとmysqlが連携されている場合、phpinfo実行結果にmysqlのライブラリが下記のように表示されます。<br>
 　[画像phpinfo実行結果]<br>
 　phpとmysqlが連携されていない場合、php.iniを編集し連携させます。
 ## phpmyadminのダウンロード
