@@ -7,7 +7,7 @@ Winauthを使用して2段階目の認証の設定を行う<br>
 メールアドレスを佐藤に送付し、招待を受けておく事<br>
 # 作業内容
 ## githubアカウントの構築
-1.[参考サイト1](https://techacademy.jp/magazine/6235) を参考にgithubにアカウントを作成しました。<br><br>
+1.[参考サイト1](https://techacademy.jp/magazine/6235) を参考にgithubにアカウントを作成しました。<br>
 ## 2段階認証の設定
 1.キーワード検索「winauth 使い方」を実施し、見つけた[参考サイト2](http://dev.classmethod.jp/cloud/aws/winauth/) を参考にWinAuth-3.5.1を<br>
 　ダウンロードしました。<br><br>
