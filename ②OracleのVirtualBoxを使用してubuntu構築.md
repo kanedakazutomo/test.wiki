@@ -42,7 +42,7 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 　　TeratermとのSSH接続がうまくいきませんでした。<br>
 　　slackを通じアドバイスを受け、[参考サイト3](http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915)を参考にし解決しました。<br>
 　　接続できない原因を調べる際にはWindows上でコマンドプロンプトを使い、VMネットワーク<br>
-　　IPアドレス二つに対しpingコマンドでping疎通確認を行いました。<br>
+　　IPアドレス二つに対しpingコマンドでping疎通確認を行いました。<br><br>
 1.VirtualBox上で、作成したVMを選択し、設定画面を開き、<br>
 　[参考サイト3](http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915)を参考にし、下記設定を実施しました。<br>
 　【設定内容】<br>
@@ -75,7 +75,7 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 ## /usr/localにaaaa.txtの作成
 1.UbuntuにTeratermでログイン後、 mkdirコマンドでディレクトリを作成しました。<br>
 　【実行コマンド】<br>
-　　*mkdir -p usr/local*<br>
+　　*mkdir -p usr/local*<br><br>
 2.touchコマンドでファイルを作成しました。<br>
 　【実行コマンド】<br>
 　　*sudo touch aaaa.txt*<br>
