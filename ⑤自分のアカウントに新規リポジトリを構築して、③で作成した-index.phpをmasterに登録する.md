@@ -12,25 +12,37 @@ masterブランチに、③で作成したindex.phpを登録する
 　今回はチェックをいれませんでした。<br>
 　gitignoreやlicenseの項目については、後で追加や変更ができるので、Noneを選択しました。<br>
 　必要項目の入力を終え「Create repository」を選択し、リポジトリを作成しました。<br>
-2.Githubでのリポジトリ作成後画面でURL項目をSSH接続方式にし、リポジトリのURLを確認しました。<br>
+2.Githubでのリポジトリ作成後画面でURL項目をSSH接続方式にし、作成したリポジトリのURLを確認しました。<br>
 　(GitHubで二重認証設定しているとhttpsではリポジトリごとの<br>
 　　 アクセストークンを生成する必要があります。)<br>
 3.VMのUbuntuにgitをインストールしました。<br>
-4.[参考サイト1](https://techacademy.jp/magazine/6235)を参考にVMのUbuntuに新規ディレクトリを作成しました。<br>
+　【実行コマンド】<br>
+　　*sudo apt install git*<br>
+4.[参考サイト1](https://techacademy.jp/magazine/6235)を参考にし、VMのUbuntuに新規ディレクトリを作成しました。<br>
 　作成したディレクトリをGitリポジトリに変換しローカルリポジトリにしました。<br>
-
+　【実行コマンド】<br>
+　　*mkdir test*<br>
+　　*cd test*<br>
+　　*git init*<br>
+## index.phpをローカルリポジトリにコミット
+1.Ubuntu内に作成したローカルリポジトリ内でindex.phpファイルをコピーしました。<br>
+　【実行コマンド】<br>
+　　*cp /etc/apache2/index.php index.php*<br>
+2.[参考サイト1](https://techacademy.jp/magazine/6235) を参考にし、<br>
+　index.phpファイルをローカルリポジトリにコミットしました。<br>
+　【実行コマンド】<br>
+　　*git add index.php*<br>
+　　*git commit -m test*<br>
+3.git statusコマンドで、ローカルリポジトリへのファイルの追加を確認しました。
+　【実行コマンド】<br>
+　　*git status*<br>
 ## GitHubにSSH接続
-・[参考サイト2](http://monsat.hatenablog.com/entry/generating-ssh-keys-for-github) <br>
-　を参考にSSH認証の公開鍵と秘密鍵を作成<br>
+1.[参考サイト2](http://monsat.hatenablog.com/entry/generating-ssh-keys-for-github)
+　を参考にし、GithubでのSSH認証の公開鍵と秘密鍵を作成しました。<br>
 ・/home/ubuntutest/.ssh/内でid_rsa.pubの中身を全てコピー<br>
 ・GitHubで「SSH Keys」→「Add key」を選択し、上記コピー内容をKey項目に貼り付け、<br>
 　公開鍵を登録<br>
 ・ssh -T git@github.comで接続を確認
-## index.phpをローカルリポジトリにコミット
-・ローカルリポジトリ内でcp /etc/apache2/index.php index.phpによりファイルをコピー<br>
-・[参考サイト1](https://techacademy.jp/magazine/6235) を参考に、<br>
-　ローカルリポジトリにgit add、git commitコマンドによりコミット<br>
-・git statusでファイルの追加を確認
 ## index.phpをmasterに登録
 ・ローカルリポジトリでgit remote add origin git@github.com:kanedakazutomo/test.gitにより<br>
 　リモートリポジトリにGitHubのリポジトリを指定<br>
