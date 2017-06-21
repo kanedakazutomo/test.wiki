@@ -1,3 +1,10 @@
+# 課題内容
+⑤で構築したmasterブランチから、sample001という名前でブランチを切る<br>
+ブランチにあるindex.phpの内容に<br>
+echo "aaa"<br>
+という追記をして保存する<br>
+併せて元のindex.phpと同じ内容で、index2.phpというファイルを追加する
+# 作業内容
 ## ブランチを切る
 ・参考サイト<https://techacademy.jp/magazine/6235> を参考に<br>
 　git branch ブランチ名 コマンドでbranch作成<br>
