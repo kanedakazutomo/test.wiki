@@ -27,8 +27,8 @@
 　　*sudo apt-get -y install php*<br>
 　　*sudo apt-get -y install php7-mysql php-gd php-mbstring*<br>
 　　*sudo service apache2 restart*<br>
-　　*sudo apt-cache search php-\**<br>
-　・MYSQL<br><br>
+　　*sudo apt-cache search php-\**<br><br>
+　・MYSQL<br>
 　【実行コマンド】<br>
 　　*cd /usr/local/src*<br>
 　　*sudo wget http://dev.mysql.com/get/mysql-apt-config_0.7.3-1_all.deb*<br>
