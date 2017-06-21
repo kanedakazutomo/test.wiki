@@ -3,14 +3,13 @@
 masterブランチに、③で作成したindex.phpを登録する
 # 作業内容
 ## 新規リポジトリの構築
-1.[参考サイト1](https://techacademy.jp/magazine/6235) を参考にし、リポジトリを作成しました。<br>
-　GitHubにログインした状態で、「New Repository」を選択し<br>
-　次に表示される画面で、「Repository name」を入力しました。<br>
-　リポジトリの種類は「Public」を選択しました。<br> 
-　リポジトリの中にあらかじめREADMEファイルを作成しておく場合は<br>
-　「Initialize this repository with a README」にチェックを入れますが、<br>
-　今回はチェックをいれませんでした。<br>
-　gitignoreやlicenseの項目については、後で追加や変更ができるので、Noneを選択しました。<br>
+1.佐藤さんから展開された[参考サイト1](https://techacademy.jp/magazine/6235) を参考にし、リポジトリを作成しました。<br>
+　GitHubにログインした状態で、「New Repository」を選択しました。<br>
+　次に表示される画面で、<br>
+　　「Repository name」を入力しました。<br>
+　　リポジトリの種類は「Public」を選択しました。<br> 
+　　「Initialize this repository with a README」にチェックをいれませんでした。<br>
+　　「gitignore」や「license」の項目については、Noneを選択しました。<br>
 　必要項目の入力を終え「Create repository」を選択し、リポジトリを作成しました。<br>
 2.Githubでのリポジトリ作成後画面でURL項目をSSH接続方式にし、作成したリポジトリのURLを確認しました。<br>
 　(GitHubで二重認証設定しているとhttpsではリポジトリごとの<br>
@@ -36,13 +35,37 @@ masterブランチに、③で作成したindex.phpを登録する
 3.git statusコマンドで、ローカルリポジトリへのファイルの追加を確認しました。
 　【実行コマンド】<br>
 　　*git status*<br>
+## ローカルリポジトリの変更をプッシュ
+1.[参考サイト1](https://techacademy.jp/magazine/6235)を参考にし、<br>
+　リモートリポジトリにGitHubのリポジトリを指定しました。<br>
+　※下記コマンドのorigin 後部分は上記で確認したSSH接続方式のURLです。
+【実行コマンド】<br>
+　　*git remote add origin git@github.com:kanedakazutomo/test.git*<br>
+2.ubuntu上のローカルリポジトリからの変更をGithubのリモートリポジトリへ<br>
+　反映させるためにプッシュしようとしました。<br>
+　【実行コマンド】<br>
+　　*sudo git push -u origin master*<br>
+　>>プッシュできませんでした。
+　　エラー文をコピーしweb検索した結果、ローカルリポジトリとリモートリポジトリの<br>
+　　sshの通信で必要な鍵交換方式による認証ができていないためだとわかりました。
 ## GitHubにSSH接続
-1.[参考サイト2](http://monsat.hatenablog.com/entry/generating-ssh-keys-for-github)
-　を参考にし、GithubでのSSH認証の公開鍵と秘密鍵を作成しました。<br>
-・/home/ubuntutest/.ssh/内でid_rsa.pubの中身を全てコピー<br>
-・GitHubで「SSH Keys」→「Add key」を選択し、上記コピー内容をKey項目に貼り付け、<br>
-　公開鍵を登録<br>
-・ssh -T git@github.comで接続を確認
+1.キーワード検索「github ssh 設定」を実施し、見つけた[参考サイト2](http://monsat.hatenablog.com/entry/generating-ssh-keys-for-github)を<br>
+　参考にし、GithubのSSH認証の公開鍵と秘密鍵を作成しました。<br>
+　【実行コマンド】<br>
+　　*ls ~/.ssh*<br>
+　　*ssh-keygen -t rsa -C "kaneda-kazutomo@avnz.co.jp"*<br>
+2.ローカルリポジトリの公開鍵をGithubに登録しました。
+1.Teratermからubuntuにログインし、VM上に存在する公開鍵ファイルの中身をコピーしました。<br>
+【実行コマンド】<br>
+　　*locate id_rsa.pub*<br>
+　　*cd /home/ubuntutest/.ssh/*<br>
+　　*vi id_rsa.pub*<br>
+　上記コマンド実行後、id_rsa.pubファイルの中身を全てコピーしました。<br>
+2.GitHubで「SSH Keys」→「Add key」を選択し、上記コピー内容をKey項目に貼り付け、<br>
+　公開鍵を登録しました。<br>
+3.TeratermからubuntuにログインしGithubとローカルリポジトリのSSH接続を確認しました。<br>
+【実行コマンド】<br>
+　　*ssh -T git@github.com*<br>
 ## index.phpをmasterに登録
 ・ローカルリポジトリでgit remote add origin git@github.com:kanedakazutomo/test.gitにより<br>
 　リモートリポジトリにGitHubのリポジトリを指定<br>
