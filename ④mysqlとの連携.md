@@ -37,4 +37,5 @@
 　　*sudo ln -s /etc/phpmyadmin/apache.conf /etc/apache2/conf-enabled/phpmyadmin.conf*<br>
 　　*sudo /etc/init.d/apache2 reload*<br>
 2.「http:// VM上UbuntuのIP/phpmyadmin」 にアクセスし、rootでログインしました。<br>
-　※パスワードはmysqlインストール時に設定したものと一致します。
+　※パスワードはmysqlインストール時に設定したものと一致します。<br>
+　[画像ログイン後画面]
