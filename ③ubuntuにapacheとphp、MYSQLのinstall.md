@@ -58,7 +58,7 @@
 　　[参考サイト2](http://qiita.com/hal1437/items/a601236d9d3b8f98d097)にあるように、<br>
 　　インストールの順番により、ほとんど自動で設定が行われることがわかり解決しました。
 ## php+apache動作確認
-1.[参考サイト2](http://qiita.com/hal1437/items/a601236d9d3b8f98d097) を参考にし、<br>
-　/var/www/htmlにphpinfo実行ファイル index.phpを作成<br>
-2.http://VM上UbuntuのIP/index.php にアクセスし、現在使用しているphpの詳細情報を閲覧しました。<br>
+1.[参考サイト2](http://qiita.com/hal1437/items/a601236d9d3b8f98d097) を参考にし、/var/www/htmlにphpinfo実行ファイル index.phpを作成しました。<br>
+2.http://VM上UbuntuのIP/index.php にアクセスし、現在使用しているphpの<br>
+　詳細情報を閲覧しました。<br>
 [画像phpinfo実行結果]
