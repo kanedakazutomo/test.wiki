@@ -16,7 +16,7 @@
 　　*sudo apt-cache policy apache2*<br>
 　　*sudo apt-get install apache2*<br>
 　　*sudo service apache2 start*<br>
-    ※サーバ起動確認として、ブラウザで「http://VMのubuntuのIP」ページをチェックしました。<br>
+    ※サーバ起動確認として、ブラウザで「http:// VMubuntuのIP 」ページをチェックしました。<br>
 　　　起動していると下記画像のように表示されます。<br>
 　　　[画像6.21Apache2起動確認]<br>
 　・php<br>
