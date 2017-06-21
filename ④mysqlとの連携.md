@@ -28,8 +28,8 @@
 2.キーワード検索「ubuntu phpmyadmin インストール」を実施し、見つけた[参考サイト1](https://www.server-world.info/query?os=Ubuntu_14.04&p=mysql&f=2)<br>
 　を参考にしphpmyadminをダウンロードしました。<br>
 　【実行コマンド】<br>
-　　*apt-get install phpmyadmin*<br>
-　　*/etc/init.d/apache2 restart*<br>
+　　*sudo apt-get install phpmyadmin*<br>
+　　*sudo /etc/init.d/apache2 restart*<br>
 ## apache+phpadminの設定
 1.[参考サイト2](http://zaka-think.com/linux/ubuntu/ubuntu%E3%81%A7phpmyadmin%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/)
 を参考にし二つの設定ファイルをシンボリックリンクでつなげました。<br>
