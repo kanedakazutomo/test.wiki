@@ -5,7 +5,7 @@ masterブランチに、③で作成したindex.phpを登録する
 ## 新規リポジトリの構築
 1.佐藤さんから展開された[参考サイト1](https://techacademy.jp/magazine/6235) を参考にし、リポジトリを作成しました。<br>
 　GitHubにログインした状態で、「New Repository」を選択しました。<br>
-　次に表示される画面で、<br>
+　次に表示される画面で、下記のように設定しました。<br>
 　　a.「Repository name」を入力しました。<br>
 　　b.リポジトリの種類は「Public」を選択しました。<br> 
 　　c.「Initialize this repository with a README」にチェックをいれませんでした。<br>
