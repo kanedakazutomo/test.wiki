@@ -3,10 +3,12 @@
 連携確認の為、phpmyadminをinstallして設定する
 # 作業内容
 ## phpとmysqlの連携確認
-1.③のphpinfoの実行結果によりphpとmysqlが連携しているのかを確認しました。<br>
-　phpとmysqlが連携されている場合、phpinfo実行結果にmysqlのライブラリが下記のように表示されます。<br>
+1.③のphpinfoの実行結果によりphpとmysqlが連携していることを確認しました。<br>
+　phpとmysqlが連携されている場合、<br>
+　phpinfo実行結果にmysqlのライブラリが下記のように表示されます。<br>
 　[画像phpinfo実行結果]<br>
-　phpとmysqlが連携されていない場合、php.iniを編集し連携させます。
+　※phpとmysqlが連携されていない場合、<br>
+　　php.iniを編集し連携させます。
 ## phpmyadminのダウンロード
 1.teratermからVMにログインし、[Webサイト](http://www.phpmyadmin.net/phpMyAdmin-4.7.1-all-languages.tar.gz)から<br>
 　phpMyAdmin-4.7.1-all-languages.tar.gzをダウンロードしようとしました。<br>
