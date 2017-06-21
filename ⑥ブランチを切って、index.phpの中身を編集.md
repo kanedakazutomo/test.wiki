@@ -22,4 +22,11 @@ echo "aaa"<br>
 ## ブランチ編集
 1.必要な編集作業を行った後、git add、git commitコマンドで<br>
 　ローカルリポジトリに変更をコミットしました。<br>
-2.Githubのリモートリポジトリに
+　【実行コマンド】<br>
+　　*git clone git@github.com:kanedakazutomo/test.git*<br>
+　　*git clone git@github.com:kanedakazutomo/test.git*<br>
+　　*git clone git@github.com:kanedakazutomo/test.git*<br>
+　　*git clone git@github.com:kanedakazutomo/test.git*<br>
+　　*git clone git@github.com:kanedakazutomo/test.git*<br>
+2.ubuntu上のローカルリポジトリからの変更をGithubのリモートリポジトリへ<br>
+　反映させるためにプッシュしました。<br>
