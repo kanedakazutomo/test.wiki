@@ -33,7 +33,7 @@
 　　*cd /usr/local/src*<br>
 　　*sudo wget http://dev.mysql.com/get/mysql-apt-config_0.7.3-1_all.deb*<br>
 　　*sudo dpkg -i mysql-apt-config_0.7.3-1_all.deb*<br>
-    ※画面が立ち上がるので、<br>
+    　※画面が立ち上がるので、<br>
 　　　=====================================<br>
 　　　MySQL Server (Currently selected: mysql-5.7)<br>
 　　　を選択<br>
