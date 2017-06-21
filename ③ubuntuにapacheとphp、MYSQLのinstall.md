@@ -17,8 +17,8 @@
 　　*sudo apt-get install apache2*<br>
 　　*sudo service apache2 start*<br>
     ※サーバ起動確認として、ブラウザで「http:// VMubuntuのIP」ページをチェックしました。<br>
-　　　起動していると下記画像のように表示されます。<br>
-　　　[画像6.21Apache2起動確認]<br><br>
+　　起動していると下記画像のように表示されます。<br>
+　　[画像6.21Apache2起動確認]<br><br>
 　・php<br>
 　【実行コマンド】<br>
 　　*sudo apt-add-repository ppa:ondrej/php*<br>
