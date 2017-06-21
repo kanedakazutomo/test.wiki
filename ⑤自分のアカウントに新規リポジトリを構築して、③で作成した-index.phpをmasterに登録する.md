@@ -6,10 +6,10 @@ masterブランチに、③で作成したindex.phpを登録する
 1.佐藤さんから展開された[参考サイト1](https://techacademy.jp/magazine/6235) を参考にし、リポジトリを作成しました。<br>
 　GitHubにログインした状態で、「New Repository」を選択しました。<br>
 　次に表示される画面で、<br>
-　　「Repository name」を入力しました。<br>
-　　リポジトリの種類は「Public」を選択しました。<br> 
-　　「Initialize this repository with a README」にチェックをいれませんでした。<br>
-　　「gitignore」や「license」の項目については、Noneを選択しました。<br>
+　　a.「Repository name」を入力しました。<br>
+　　b.リポジトリの種類は「Public」を選択しました。<br> 
+　　c.「Initialize this repository with a README」にチェックをいれませんでした。<br>
+　　d.「gitignore」や「license」の項目については、Noneを選択しました。<br>
 　必要項目の入力を終え「Create repository」を選択し、リポジトリを作成しました。<br>
 2.Githubでのリポジトリ作成後画面でURL項目をSSH接続方式にし、作成したリポジトリのURLを確認しました。<br>
 　(GitHubで二重認証設定しているとhttpsではリポジトリごとの<br>
