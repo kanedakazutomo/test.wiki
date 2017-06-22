@@ -6,7 +6,7 @@
 1.③のphpinfoの実行結果によりphpとmysqlが連携していることを確認しました。<br>
 　phpとmysqlが連携されている場合、<br>
 　phpinfo実行結果にmysqlのライブラリが下記のように表示されます。<br>
-　[画像phpinfo実行結果]<br>
+　![mysql-phpinfor](https://user-images.githubusercontent.com/29188699/27413748-4cdf6fc8-5738-11e7-8886-185a815f8e9a.png)<br><br>
 　※phpとmysqlが連携されていない場合、<br>
 　　php.iniを編集し連携させます。
 ## phpmyadminのダウンロード
@@ -38,4 +38,4 @@
 　　*sudo /etc/init.d/apache2 reload*<br><br>
 2.「http:// VM上UbuntuのIP/phpmyadmin」 にアクセスし、rootでログインしました。<br>
 　※パスワードはmysqlインストール時に設定したものと一致します。<br>
-　[画像ログイン後画面]
+　![画像phpmyadminログイン後画面](https://user-images.githubusercontent.com/29188699/27413764-655b585a-5738-11e7-823f-a66eb0fc0919.png)
