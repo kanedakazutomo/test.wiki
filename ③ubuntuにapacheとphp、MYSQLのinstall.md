@@ -18,7 +18,7 @@
 　　*sudo service apache2 start*<br>
     ※サーバ起動確認として、ブラウザで「http:// VMubuntuのIP」ページをチェックしました。<br>
 　　起動していると下記画像のように表示されます。<br>
-　　[画像6.21Apache2起動確認]<br><br>
+　　![画像6.21Apache2起動確認](https://user-images.githubusercontent.com/29188699/27413312-837ded50-5735-11e7-98ab-b45947a3cf26.png)<br><br>
 　・php<br>
 　【実行コマンド】<br>
 　　*sudo apt-add-repository ppa:ondrej/php*<br>
@@ -69,4 +69,4 @@
 　　　=====================================<br><br>
 2.「http:// VM上UbuntuのIP/index.php」にアクセスし、現在使用しているphpの<br>
 　詳細情報を閲覧しました。<br>
-https://github.com/kanedakazutomo/test/blob/sample002/2017%206%E6%9C%88%E7%A0%94%E4%BF%AE%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%E7%94%BB%E5%83%8F/6.13phpinfo%E5%AE%9F%E8%A1%8C%E7%B5%90%E6%9E%9C1.png
+![php実行結果](https://user-images.githubusercontent.com/29188699/27413353-c25e433a-5735-11e7-9d10-00bd0f62832c.png)
