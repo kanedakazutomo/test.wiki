@@ -13,7 +13,7 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 ## Ubuntuのダウンロード
 1.Ubuntuの公式サイトから[isoファイル 64bit版](https://www.ubuntu.com/download/desktop) をダウンロードしました。
 ## VMの作成
-1.[参考サイト2](http://sicklylife.hatenablog.com/entry/2016/11/28/210512) を参考に操作を進め、VirtualBox上での設定を実施しました。<br>
+1.[参考サイト2](http://sicklylife.hatenablog.com/entry/2016/11/28/210512) を参考に操作を進め、VirtualBox上での設定を実施しました。<br><br>
 　【設定内容】<br>
 　　・VMの作成<br>
 　　　a.VMの名前　→　他のVMと区別できれば、どのようなものでも構いません。<br>
@@ -24,7 +24,7 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 2.上記設定後、VM上設定画面で「作成」を選択し、VMを作成しました。<br>
 ## VMにUbuntuをインストール
 1.Ubuntuインストールのために、作成後VMの設定を[参考サイト2](http://sicklylife.hatenablog.com/entry/2016/11/28/210512)を参考にし実施しました。<br>
-　VirtualBox上で、作成したVMを選択し、設定画面を開き下記設定を実施しました。<br>
+　VirtualBox上で、作成したVMを選択し、設定画面を開き下記設定を実施しました。<br><br>
 　【設定内容】<br>
 　　・仮想ハードディスクドライブの追加<br>
 　　　a.ハードディスクのファイルタイプ　→　「VDI」を選択しました。<br>
@@ -44,7 +44,7 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 　　接続できない原因を調べる際にはWindows上でコマンドプロンプトを使い、VMネットワーク<br>
 　　IPアドレス二つに対しpingコマンドでping疎通確認を行いました。<br><br>
 1.VirtualBox上で、作成したVMを選択し、設定画面を開き、<br>
-　[参考サイト3](http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915)を参考にし、下記設定を実施しました。<br>
+　[参考サイト3](http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915)を参考にし、下記設定を実施しました。<br><br>
 　【設定内容】<br>
 　　・二つのネットワークアダプターを有効化(NAT、ホストオンリーアダプター)<br>
 　　　○NAT<br>
@@ -54,7 +54,7 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 　　　a.アダプタータイプ　→　「準仮想化ネットワーク」を選択しました。<br>
 　　　b.プロミスキャスモード　→　「全て許可」を選択しました。<br><br>
 2.VirtualBox上の環境設定にて、[参考サイト3](http://iwamocchan11.hatenadiary.jp/entry/2015/08/05/224915)を参考にし、<br>
-　ホストオンリーネットワークの設定を実施しました。<br> 
+　ホストオンリーネットワークの設定を実施しました。<br> <br>
 　【設定内容】<br>
 　　・ホストオンリーネットワークの追加<br>
 　　  ホストオンリーネットワークがない場合には、ホストオンリーネットワークを追加します。<br>
@@ -64,7 +64,7 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 1.VM上Ubuntuを起動しました。<br><br>
 2.Ctrl + Alt + T でターミナルを起動しました。<br><br>
 3.[参考サイト4](http://qiita.com/a_k0406/items/660e686285ead5ac93f4)を参考にし、ubuntuにSSHをインストールし<br>
-　TeratermとSSH接続できるようにしました。<br>
+　TeratermとSSH接続できるようにしました。<br><br>
 　【実行コマンド】<br>
 　　*sudo apt-get install ssh*<br>
 　　*sudo apt-get install openssh-server*<br>
@@ -73,10 +73,10 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 　SSH接続しました。<br>
 　※ユーザー名、パスフレーズはVMに設定したものと一致します。
 ## /usr/localにaaaa.txtの作成
-1.UbuntuにTeratermでログイン後、 mkdirコマンドでディレクトリを作成しました。<br>
+1.UbuntuにTeratermでログイン後、 mkdirコマンドでディレクトリを作成しました。<br><br>
 　【実行コマンド】<br>
 　　*mkdir -p usr/local*<br><br>
-2.touchコマンドでファイルを作成しました。<br>
+2.touchコマンドでファイルを作成しました。<br><br>
 　【実行コマンド】<br>
 　　*sudo touch aaaa.txt*<br>
 　　*ls -l*<br>
