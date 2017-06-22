@@ -9,6 +9,7 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 　選択しVirtualBox5.1.22.をダウンロードしました。<br>
 　>>ダウンロードの際に、どのパッケージをダウンロードすべきか判断できませんでしたが、<br>
 　　佐藤さんにアドバイスをもらい、解決しました。<br><br>
+![VirtualBoxダウンロード](https://user-images.githubusercontent.com/29188699/27412396-3b9bbc8e-572f-11e7-9e37-4b1cbf9a8376.png)
 2.[参考サイト1](https://eng-entrance.com/virtualbox-install)を参考に操作を進め、VirtualBoxをインストールしました。
 ## Ubuntuのダウンロード
 1.Ubuntuの公式サイトから[isoファイル 64bit版](https://www.ubuntu.com/download/desktop) をダウンロードしました。
