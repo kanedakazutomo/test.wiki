@@ -54,9 +54,13 @@
 　>>インストール後の設定をどのようにすればApacheとphpが連携するのか<br>
 　　わかりませんでした。<Br>
 　　佐藤さんのアドバイスを受け、WindowsでWinscpをインストールし、ホストと<br>
-　　VMを接続しubuntu内の構造の把握を行い、理解度を深めました。<br>
+　　VMを接続し視覚化することでubuntu内の構造の把握を行い、理解度を深めました。<br>
 　　[参考サイト2](http://qiita.com/hal1437/items/a601236d9d3b8f98d097)にあるように、<br>
-　　インストールの順番により、ほとんど自動で設定が行われることがわかり解決しました。
+　　インストールの順番により、ほとんど自動で設定が行われることがわかり解決しました。<br>
+　　※Winscp起動画面<br>
+![Winscp1](https://user-images.githubusercontent.com/29188699/27413570-2b1cf8de-5737-11e7-8f44-fad24ccb3bea.png)
+　　※Winscpログイン後画面<br>
+![Winscp2](https://user-images.githubusercontent.com/29188699/27413575-3233cb02-5737-11e7-8f06-2f9bbfe7f366.png)
 ## php+apache動作確認
 1.[参考サイト2](http://qiita.com/hal1437/items/a601236d9d3b8f98d097) を参考にし、/var/www/htmlにphpinfo実行ファイル index.phpを作成しました。<br><br>
 　　【実行コマンド】<br>
