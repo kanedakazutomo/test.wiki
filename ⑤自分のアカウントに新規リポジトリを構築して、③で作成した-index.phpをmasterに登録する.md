@@ -5,14 +5,17 @@ masterブランチに、③で作成したindex.phpを登録する
 ## 新規リポジトリの構築
 1.佐藤さんから展開された[参考サイト1](https://techacademy.jp/magazine/6235) を参考にし、リポジトリを作成しました。<br>
 　GitHubにログインした状態で、「New Repository」を選択しました。<br>
+![new repository](https://user-images.githubusercontent.com/29188699/27413931-3e38763a-5739-11e7-9fe2-41e83bf982c2.png)<br><br>
 　次に表示される画面で、下記のように設定しました。<br>
 　　a.「Repository name」を入力しました。<br>
 　　b.リポジトリの種類は「Public」を選択しました。<br> 
 　　c.「Initialize this repository with a README」にチェックをいれませんでした。<br>
 　　d.「gitignore」や「license」の項目については、Noneを選択しました。<br>
-　必要項目の入力を終え「Create repository」を選択し、リポジトリを作成しました。<br><br>
+　必要項目の入力を終え「Create repository」を選択し、リポジトリを作成しました。<br>
+![create new repository](https://user-images.githubusercontent.com/29188699/27413984-84e5e572-5739-11e7-84bf-397e684a6ed0.png)<br><br>
 2.Githubのリポジトリ作成後画面でURL項目をSSH接続方式にし、<br>
-　作成したリポジトリのURLを確認しました。<br><br>
+　作成したリポジトリのURLを確認しました。<br>
+![SSH方式](https://user-images.githubusercontent.com/29188699/27414113-4393df9c-573a-11e7-9a14-ccc97ea754c2.png)<br><br>
 3.VMのUbuntuにgitをインストールしました。<br><br>
 　【実行コマンド】<br>
 　　*sudo apt install git*<br><br>
@@ -61,7 +64,8 @@ masterブランチに、③で作成したindex.phpを登録する
 　　*vi id_rsa.pub*<br><br>
 　上記コマンド実行後、id_rsa.pubファイルの中身を全てコピーしました。<br><br>
 3.GitHubで「SSH Keys」→「Add key」を選択し、上記コピー内容をKey項目に貼り付け、<br>
-　公開鍵を登録しました。<br><br>
+　公開鍵を登録しました。<br>
+![SSHKey](https://user-images.githubusercontent.com/29188699/27414208-dd2c9e1e-573a-11e7-9b41-6a8cf36992bd.png)<br><br>
 4.TeratermからubuntuにログインしGithubとローカルリポジトリのSSH接続を確認しました。<br><br>
 【実行コマンド】<br>
 　　*ssh -T git@github.com*<br>
