@@ -31,12 +31,11 @@ OracleのVirtualBoxをダウンロードしてきてローカルにubuntuをイ�
 　VirtualBox上で、作成したVMを選択し、設定画面を開き下記設定を実施しました。<br><br>
 　【設定内容】<br>
 　　・仮想ハードディスクドライブの追加<br>
-![ハードディスク1](https://user-images.githubusercontent.com/29188699/27412942-58d5649a-5733-11e7-8e00-d4da69701c44.png)<br><br>
 　　　a.ハードディスクのファイルタイプ　→　「VDI」を選択しました。<br>
 ![ハードディスク2](https://user-images.githubusercontent.com/29188699/27412946-5df82700-5733-11e7-9f2e-99b986157cb0.png)<br><br>
 　　　b.物理ハードディスクにあるストレージ　→　「可変サイズ」を選択しました。<br>
 ![ハードディスク3](https://user-images.githubusercontent.com/29188699/27412955-68103660-5733-11e7-88e3-e697c8fa98e2.png)<br><br>
-　　　c.ファイルの場所とサイズ　→　場所は任意の場所で構いません。<br>
+　　　c.ファイルの場所とサイズ　→　場所はデフォルトのままにしました。<br>
 　　　　　　　　　　　　　　　　 　サイズ「20.00 GB」に変更しました。<br>
 ![ハードディスク4](https://user-images.githubusercontent.com/29188699/27412956-6df2be5e-5733-11e7-9757-56f9664a0029.png)<br><br>
 　　・仮想光学ドライブを追加<br>
