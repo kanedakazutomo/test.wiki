@@ -24,7 +24,7 @@ Winauthを使用して2段階目の認証の設定を行う<br>
 　設定を完了しました。<br>
 　※ワンタイムパスワードは時間で変化するため、最新のものを使う必要があります。<br><br>
 7.Githubセキュリティ設定画面でTwo-factor authenticationのstatusがonであること<br>
-　を確認しました。<br>
+　を確認しました。<br><br>
 ![二段階認証確認画面](https://user-images.githubusercontent.com/29188699/27412055-fbb61490-572c-11e7-9e16-88a82519b6a3.png)
 ## slackへのアクセス
 1.キーワード検索「slack」を実施し、手順に従いアカウントを作成しました。<br><br>
